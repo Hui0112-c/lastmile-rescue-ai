@@ -1,0 +1,25 @@
+﻿.env
+.env.*
+!.env.example
+.venv/
+venv/
+__pycache__/
+*.pyc
+node_modules/
+dist/
+*.db
+
+# Local backups and archives
+*.backup
+/backups/
+*.zip
+
+# Previous source-code versions
+*.before_*
+
+# Test output
+**/test-results/
+
+*.before_*
+/frontend/frontend/
+**/test-results/
